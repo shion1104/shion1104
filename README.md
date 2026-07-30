@@ -166,8 +166,8 @@ CMS をつなぐハイブリッド構成で、
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dog_aa_dark.png">
-  <img src="assets/dog_aa_light.png" alt="犬のアスキーアート" width="760">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dog_dark.svg">
+  <img src="assets/dog_light.svg" alt="犬のアスキーアート: Woof! I <3 dogs. ...and shipping code." width="705">
 </picture>
 
 ### **― はい、犬が大好きです。🐾**
@@ -175,6 +175,31 @@ CMS をつなぐハイブリッド構成で、
 *コードを書いていない時間は、だいたい犬のことを考えています。*
 
 </div>
+
+<details>
+<summary>この子のソース（コピーして使ってください）</summary>
+
+```
+                                          .--------------------------.
+                                         /  Woof!  I <3 dogs.         \
+                 _.-~~~-._              |   ...and shipping code.     |
+        .--.  .-'         `-.  .--.      \                           /
+       /    \/                \/    \     `----.  .-----------------'
+      |      |    o       o    |      |        \/
+      |      |                 |      |
+      |       \      (_)      /       |
+       \       \     \_/     /       /
+        \       `-._     _.-'       /
+         `--.       `---'       .--'
+             `--.._________..--'
+                  |         |
+              ,--'           `--.
+             /                   \
+            |     ,--.   ,--.     |
+             \___/    \_/    \___/
+```
+
+</details>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=150&section=footer&text=Thanks%20for%20stopping%20by!&fontSize=24&fontColor=ffffff&fontAlignY=72&animation=fadeIn" />
