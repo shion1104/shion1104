@@ -166,8 +166,8 @@ CMS をつなぐハイブリッド構成で、
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dachs_dark.svg">
-  <img src="assets/dachs_light.svg" alt="ダックスフンドのアスキーアート" width="864">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dachshund_dark.png">
+  <img src="assets/dachshund_light.png" alt="ダックスフンドのアスキーアート" width="640">
 </picture>
 
 ### **― はい、犬が大好きです。🐾**
@@ -175,29 +175,6 @@ CMS をつなぐハイブリッド構成で、
 *コードを書いていない時間は、だいたい犬のことを考えています。*
 
 </div>
-
-<details>
-<summary>この子のソース（コピーして使ってください）</summary>
-
-```
-　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 ＿,,.-==-､,.-=､
-　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 ミ='": : ミ: : : : :',': : : :ヽ、
-　　　　　　　　　　　　　　　　　　　　　　　　　　　　彡ミ: : :r‐‐､彡: : :;;: : : : : : :ヽ彡
-　 r‐､　　　 ,r‐────--､　　　　　　　　　　彡ミミj: :/(:::::0)>: : : : : : : : r‐-､ヾミ
-　 ヽ: :ヽ､_/: : : : : : : : : : : : : : ｀ヽ、　　　　　 彡ミミミj: /:｀¨¨´彡: : : : : : : :(0:::::): jミﾐ
-　　　ヽ: : i: : : : : : : : : : : : : : : : : : :｀ヽ､　　 彡ミミミミl: : : : : : : : : : ;r‐　=､: :｀¨: jミミﾐ
-　　　　 ヽj: : : : : : : : : : : : : : : : : : : : : : :｀ｰ川川川川: : : : : : : : :f:::::::::::::::::::i: : : jミミミﾐ
-　　　　　{: : : : : : : : : : : : : : : : : : : : : : : : : :川川川川: : : : : : : : :{((:::)):::((:::)): : jミミミミﾐ
-　　　　　',: : : : : : : : : : : : : : : : : : : : : : : : :彡彡川川',',: : : : : : : : ｀ヽ: : : :ノ: : : jミﾐミミミ㍉
-　　　　　 ',: : : : : : : : : : : : : : : : : : : : : : : :彡彡彡彡㌢'''ｰ=ゝ､＿＿_人＿　 ﾉﾉiミミミミﾐ
-　　　　　 ヽ: : : : :',,: : : : : : : : : : : : : : : : : 彡彡彡㌢: : : : : : ｀ヽ;;;:::::::::::::::;;;㌢ﾐﾞ¨iミミミミ
-　　　　　　 ヽ: : : : :',,: : : : : : : : : : : : : : : : 〃〃: :ミミ: : : : : : : : : : ￣: :￣: : :彡 ヽミミミ
-　　　　　　　 ヽ: : : f´｀ヽ: : : : : : : : : : : :〃〃: : iﾞヽ彡 : : : : : : : : : : : : : : : : 彡　　ヽミミ
-　　　　　　　　 ﾞi: : ::l　　 ヽ: : : : : : : : : 〃: : : : : ヽヾヽ彡: : : : : : : : : : : : : : : 彡　　　　｀㍉
-　　　　　　　　　l: : : ヽ　　 ヽ: : : : : : :〃: : : : : : : :ヽO7ヽ川: : : : : : : : : : : : 彡
-```
-
-</details>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=150&section=footer&text=Thanks%20for%20stopping%20by!&fontSize=24&fontColor=ffffff&fontAlignY=72&animation=fadeIn" />
