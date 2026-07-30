@@ -122,15 +122,11 @@ CMS をつなぐハイブリッド構成で、
 
 ---
 
-## 📊 **GitHub Analytics**
+## 📊 **Activity**
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shion1104&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7df9ff&icon_color=7df9ff" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shion1104&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7df9ff" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=shion1104&theme=tokyonight&hide_border=true&background=0d1117&ring=7df9ff&fire=7df9ff&currStreakLabel=7df9ff&border_radius=10" alt="streak stats" />
+  <img src="https://img.shields.io/github/created-at/shion1104/shion1104?style=for-the-badge&label=ON%20GITHUB%20SINCE&labelColor=161b22&color=7df9ff" />
+  <img src="https://img.shields.io/github/last-commit/shion1104/shion1104?style=for-the-badge&label=LAST%20COMMIT&labelColor=161b22&color=7df9ff" />
 </div>
 
 <div align="center">
