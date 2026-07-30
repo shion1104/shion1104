@@ -1,102 +1,183 @@
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=shion1104&fontSize=72&fontColor=ffffff&fontAlignY=32&desc=Indie%20Developer%20%C2%B7%20Japan&descAlignY=52&descSize=18&animation=fadeIn" />
+</div>
+
+<div align="center">
+  <a href="https://github.com/shion1104">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2600&pause=900&color=7DF9FF&center=true&vCenter=true&width=680&lines=%24+whoami+%E2%86%92+shion;Games+%2F+Web+%2F+Mobile+%E2%80%94+I+build+all+of+it;Godot+%E2%9C%A6+Next.js+%E2%9C%A6+Flutter;From+idea+to+shipped.+Always." alt="Typing SVG" />
+  </a>
+</div>
+
+<div align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=150&section=header&animation=twinkling" />
+  <img src="https://img.shields.io/badge/Location-Japan%20%F0%9F%87%AF%F0%9F%87%B5-0d1117?style=for-the-badge&labelColor=161b22" />
+  <img src="https://img.shields.io/badge/Focus-Indie%20Game%20%2B%20Product-0d1117?style=for-the-badge&labelColor=161b22" />
+  <img src="https://img.shields.io/badge/Fuel-Coffee%20%E2%98%95-0d1117?style=for-the-badge&labelColor=161b22" />
+  <img src="https://komarev.com/ghpvc/?username=shion1104&style=for-the-badge&color=7df9ff&label=VISITORS" />
 </div>
 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=A9FEF7&center=true&vCenter=true&width=600&lines=Hey+there!+I'm+User+%F0%9F%91%8B;Flutter+Developer+%F0%9F%9A%80;Mobile+App+Enthusiast+%E2%9C%A8;Always+Learning+New+Things+%F0%9F%93%9A" alt="Typing SVG" />
-</div>
+---
 
-## 🌟 **About Me**
+## ⚡ **About Me**
 
 <div align="center">
-
 <table>
 <tr>
-<td width="200" align="center">
-<img src="https://skillicons.dev/icons?i=flutter" width="100" height="100" alt="Flutter" />
-<br><strong>Flutter</strong>
+<td width="220" align="center" valign="middle">
+<img src="https://skillicons.dev/icons?i=godot,flutter,nextjs,supabase&perline=2" width="170" />
+<br><br><strong>Build anything.</strong>
 </td>
-<td width="400" align="left">
+<td width="440" align="left" valign="middle">
 
-### 👋 **Hi, I'm User!**
-🚀 **Flutter Developer** passionate about mobile development  
+```yaml
+name:    shion
+role:    Indie / Full-stack Developer
+based:   Japan 🇯🇵
+making:  games, web apps, mobile apps
+motto:   "Ship it, then make it beautiful."
+```
 
-🌍 **Location:** Japan 🇯🇵  
-💼 **Focus:** Building beautiful mobile applications  
-☕ **Powered by:** Coffee and curiosity  
-🎯 **Goal:** Creating amazing user experiences  
+🎮 &nbsp;**Games** — Godot 4 / GDScript / Steam multiplayer
+🌐 &nbsp;**Web** — Next.js · TypeScript · Tailwind · WordPress
+📱 &nbsp;**Mobile** — Flutter · Dart · Supabase · Firebase
+🧠 &nbsp;**Now** — solo-shipping a party game to Steam
 
 </td>
 </tr>
 </table>
-
 </div>
+
+---
+
+## 🚧 **Currently Building**
+
+<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🕵️ WAZATO
+> **そのミス、ワザと？**
+
+Steam 向けオンライン・パーティーゲーム。
+ミニゲームの「失敗」に紛れ込んだスパイを探す
+正体隠匿マルチプレイ。
+
+`Godot 4` `GDScript` `Steamworks` `Host-authority RPC`
+
+</td>
+<td width="50%" valign="top">
+
+### 🛡️ Web Products
+> **設計から運用まで一人で**
+
+Next.js のフロントと WordPress の
+CMS をつなぐハイブリッド構成で、
+実運用中のサイトを開発・保守。
+
+`Next.js 15` `TypeScript` `PHP` `GitHub Actions`
+
+</td>
+</tr>
+</table>
+</div>
+
+---
+
+## 🛠️ **Tech Stack**
+
+<div align="center">
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+
+### 🎮 Game Dev
+<img src="https://skillicons.dev/icons?i=godot,unity,cs,blender" />
+
+### 📱 Mobile
+<img src="https://skillicons.dev/icons?i=flutter,dart,swift,kotlin" />
+
+### ☁️ Backend & BaaS
+<img src="https://skillicons.dev/icons?i=supabase,firebase,nodejs,ruby,rails" />
+
+</td>
+<td width="50%" align="center" valign="top">
+
+### 🌐 Web
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,php" />
+
+### 🗄️ Database
+<img src="https://skillicons.dev/icons?i=postgresql,sqlite,mysql" />
+
+### 🔧 Tools & Design
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,ps,postman" />
+
+</td>
+</tr>
+</table>
+</div>
+
+---
 
 ## 📊 **GitHub Analytics**
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=user&theme=transparent&border_radius=10&starting_year=2020" alt="readme streak stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shion1104&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7df9ff&icon_color=7df9ff" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shion1104&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7df9ff" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=user&custom_title=User's%20GitHub%20Activity%20Graph&bg_color=0d1117&color=58a6ff&line=58a6ff&point=58a6ff&area=true&hide_border=true" />
-</div>
-
-## 🛠️ **Tech Stack**
-
-<table align="center">
-<tr>
-<td width="50%" align="center" valign="top">
-
-### 📱  **Mobile Development**
-<img src="https://skillicons.dev/icons?i=flutter,dart" />
-
-### ☁️  **Backend as a Service (BaaS)**
-<img src="https://skillicons.dev/icons?i=supabase,firebase" />
-
-### 🔧  **Development Tools**
-<img src="https://skillicons.dev/icons?i=vscode,git,github,postman" />
-
-</td>
-<td width="50%" align="center" valign="top">
-
-### 🗄️  **Database**
-<img src="https://skillicons.dev/icons?i=postgresql,sqlite" />
-
-### 🎨  **Design**
-<img src="https://skillicons.dev/icons?i=figma,xd,photoshop" />
-
-### 💻  **Languages & Frameworks**
-<img src="https://skillicons.dev/icons?i=ruby,rails,js,ts,html,css" />
-
-</td>
-</tr>
-</table>
-
-## 🏆 **GitHub Trophies (Commits)**
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=user&theme=transparent&no-frame=true&no-bg=false&margin-w=4&column=7&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C&title=Commit,Commits" />
-</div>
-
-## 💭 **Random Dev Quote**
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=transparent" />
+  <img src="https://streak-stats.demolab.com?user=shion1104&theme=tokyonight&hide_border=true&background=0d1117&ring=7df9ff&fire=7df9ff&currStreakLabel=7df9ff&border_radius=10" alt="streak stats" />
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=120&section=footer&animation=twinkling" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shion1104&custom_title=Contribution%20Graph&bg_color=0d1117&color=7df9ff&line=7df9ff&point=ffffff&area=true&area_color=1f6feb&hide_border=true" />
+</div>
+
+---
+
+## 💭 **Dev Quote of the Day**
+
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+</div>
+
+---
+
+## 🤝 **Connect**
+
+<div align="center">
+  <a href="https://github.com/shion1104">
+    <img src="https://img.shields.io/badge/GitHub-shion1104-0d1117?style=for-the-badge&logo=github&logoColor=7df9ff&labelColor=161b22" />
+  </a>
 </div>
 
 <div align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="1000">
-  
-  **⭐ From [user](https://github.com/user) with ❤️**
-  
-  *"Flutter makes everything beautiful! 🦋"*
+</div>
+
+---
+
+## 🐕 **P.S.**
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains%20Mono&weight=600&size=22&duration=3000&pause=1200&color=7DF9FF&multiline=true&width=620&height=260&repeat=true&lines=%20%20%20__%20%20%20%20%20%20_%20%20%20%20%20%20%20%20%3B%20%20o%27%27%29%7D____%2F%2F%20%20%20%20%20%20%20%3B%20%20%20%60_%2F%20%20%20%20%20%20%29%20%20%20%20%20%20%20%3B%20%20%20%28_%28_%2F-%28_%2F%20%20%20%20%20%20%20%20%3B%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3B%20%20woof.%20dog%20person%2C%20always." alt="dog ascii art" />
+</div>
+
+<div align="center">
+
+```
+        __      _
+       o'')}____//        < 犬が好きです。
+        `_/      )
+        (_(_/-(_/
+```
+
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=150&section=footer&text=Thanks%20for%20stopping%20by!&fontSize=24&fontColor=ffffff&fontAlignY=72&animation=fadeIn" />
 </div>
