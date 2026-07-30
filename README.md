@@ -164,17 +164,15 @@ CMS をつなぐハイブリッド構成で、
 ## 🐕 **P.S.**
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains%20Mono&weight=600&size=22&duration=3000&pause=1200&color=7DF9FF&multiline=true&width=620&height=260&repeat=true&lines=%20%20%20__%20%20%20%20%20%20_%20%20%20%20%20%20%20%20%3B%20%20o%27%27%29%7D____%2F%2F%20%20%20%20%20%20%20%3B%20%20%20%60_%2F%20%20%20%20%20%20%29%20%20%20%20%20%20%20%3B%20%20%20%28_%28_%2F-%28_%2F%20%20%20%20%20%20%20%20%3B%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3B%20%20woof.%20dog%20person%2C%20always." alt="dog ascii art" />
-</div>
 
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dog_aa_dark.png">
+  <img src="assets/dog_aa_light.png" alt="犬のアスキーアート" width="760">
+</picture>
 
-```
-        __      _
-       o'')}____//        < 犬が好きです。
-        `_/      )
-        (_(_/-(_/
-```
+### **― はい、犬が大好きです。🐾**
+
+*コードを書いていない時間は、だいたい犬のことを考えています。*
 
 </div>
 
